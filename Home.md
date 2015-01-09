@@ -1,4 +1,4 @@
-Installing `python` and `boost-python` on MacOSX with Homebrew
+Installing `python` and `boost-python` on MacOSX with [Homebrew](http://brew.sh/)
 
 ```
 % brew install python3
